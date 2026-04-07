@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mario CodeQuest - Mundo Bugado</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="topbar">
+      <div>
+        <h1>🕹️ Mario CodeQuest</h1>
+        <p>Conserte o mundo digital resolvendo desafios de programação.</p>
+      </div>
+      <div class="selectors">
+        <label for="langSelect">Linguagem:</label>
+        <select id="langSelect">
+          <option value="js">JavaScript</option>
+          <option value="python">Python</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="hud">
+      <span>Fase: <strong id="phaseLabel">1</strong>/5</span>
+      <span>❤️ Vidas: <strong id="livesLabel">3</strong></span>
+      <span>🪙 Moedas: <strong id="coinsLabel">0</strong></span>
+      <span>📈 Progresso: <strong id="progressLabel">0%</strong></span>
+    </section>
+
+    <main class="layout">
+      <section class="canvas-panel">
+        <canvas id="gameCanvas" width="900" height="420"></canvas>
+        <div class="legend">
+          <span>⬅️➡️ Andar</span>
+          <span>␣ Pular</span>
+          <span>Desafio correto desbloqueia ação especial da fase</span>
+        </div>
+      </section>
+
+      <aside class="code-panel">
+        <h2 id="challengeTitle">Desafio da Fase</h2>
+        <p id="storyText"></p>
+        <p id="challengeText"></p>
+
+        <textarea id="codeInput" spellcheck="false"></textarea>
+        <div class="buttons">
+          <button id="runCodeBtn">Executar Código</button>
+          <button id="hintBtn">Dica</button>
+          <button id="solutionBtn">Solução</button>
+        </div>
+
+        <div id="feedback" class="feedback"></div>
+        <pre id="exampleBox" class="example"></pre>
+      </aside>
+    </main>
+  </div>
+
+  <script src="js/levels.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

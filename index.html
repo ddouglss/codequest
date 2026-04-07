@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest - Aprenda Programação Jogando!</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 CodeQuest</h1>
+            <p>Aprenda lógica de programação de forma divertida!</p>
+            <div class="controls">
+                <label for="language">Linguagem:</label>
+                <select id="language">
+                    <option value="js">JavaScript</option>
+                    <option value="python">Python</option>
+                    <option value="csharp">C#</option>
+                    <option value="java">Java</option>
+                </select>
+                <button id="toggleTheme">🌙</button>
+            </div>
+        </header>
+
+        <div id="gameArea">
+            <!-- Progresso -->
+            <div class="progress">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <span id="levelInfo">Nível 1/8</span>
+                <span id="score">⭐ 0</span>
+            </div>
+
+            <!-- Conteúdo do nível -->
+            <div id="levelContent">
+                <div id="explanation" class="explanation"></div>
+                <textarea id="codeEditor" placeholder="Escreva seu código aqui..."></textarea>
+                <div class="buttons">
+                    <button id="testBtn">✅ Testar Código</button>
+                    <button id="hintBtn">💡 Dica</button>
+                    <button id="solutionBtn">🔓 Mostrar Solução</button>
+                    <button id="nextBtn" disabled>Próximo Nível →</button>
+                </div>
+                <div id="feedback"></div>
+                <div id="output"></div>
+            </div>
+
+            <!-- Conquistas -->
+            <div id="achievements" class="achievements">
+                <h3>🏆 Conquistas</h3>
+                <div id="achieveList"></div>
+            </div>
+
+            <!-- Timer para modo desafio (extra) -->
+            <div id="timer" class="timer" style="display: none;">
+                <span>Tempo: <span id="timeLeft">30</span>s</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/evaluator.js"></script>
+    <script src="js/levels.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
